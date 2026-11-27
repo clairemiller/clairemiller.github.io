@@ -1,0 +1,19 @@
+title: "Claire's Website"
+name: Claire Miller
+subtitle: ARC DECRA Fellow, The University of Melbourne
+description: Research in computational biology and mathematical modelling.
+url: "https://clairemiller.github.io"
+baseurl: ""
+email: miller.c@unimelb.edu.au
+orcid: "https://orcid.org/0000-0003-0758-9447"
+cv: /resources/ClaireMiller_CV.pdf
+profile_image: /resources/profile_photo.jpg
+
+collections:
+  projects:
+    output: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

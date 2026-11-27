@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="{{ site.description | escape }}">
+    <title>{{ site.title | escape }}</title>
+    <meta property="og:title" content="{{ site.title | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="{{ site.description | escape }}">
+    <meta property="og:url" content="{{ '/' | absolute_url }}">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans&amp;display=swap">
+    <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}" media="screen">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    {{ content }}
+    <script src="{{ '/scripts/overlay.js' | relative_url }}"></script>
+    <script src="{{ '/scripts/get_time.js' | relative_url }}"></script>
+</body>
+</html>
